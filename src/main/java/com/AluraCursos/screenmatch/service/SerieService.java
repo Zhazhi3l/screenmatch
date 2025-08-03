@@ -15,7 +15,7 @@ import java.util.stream.Collectors;
 @Service
 public class SerieService {
     @Autowired
-    private SerieRepository repository; // Este es el controlador de inyección  independiencias
+    private SerieRepository repository; // Este es el controlador de inyección de dependiencias
 
     public List<SerieDTO> obtenerTodasSeries() {
         return convierteDatos(repository.findAll());
